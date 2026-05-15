@@ -1,0 +1,18 @@
+{
+  "compilerOptions": {
+    /* Ngôn ngữ JS được compile ra */
+    "target": "ES6",
+
+    /* Dùng module cho browser */
+    "module": "ES6",
+
+    /* Bật kiểm tra strict */
+    "strict": true,
+
+    /* Tạo source map */
+    "sourceMap": true,
+
+    /* Bỏ qua check thư viện */
+    "skipLibCheck": true
+  }
+}
